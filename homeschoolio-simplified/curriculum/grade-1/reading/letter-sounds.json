@@ -1,0 +1,40 @@
+{
+  "id": "g1-reading-letter-sounds",
+  "title": "Letter Sounds and Phonics",
+  "description": "Learn letter sounds and basic phonics patterns",
+  "gradeLevel": "grade-1",
+  "subject": "reading",
+  "ageRange": [6, 7],
+  "difficultyLevel": 2,
+  "estimatedDuration": 45,
+  "learningObjectives": [
+    "Identify letter sounds",
+    "Blend simple words",
+    "Read CVC words"
+  ],
+  "materialsNeeded": [
+    "Letter cards",
+    "Phonics worksheets",
+    "Beginning reader books"
+  ],
+  "activities": [
+    {
+      "title": "Sound It Out",
+      "type": "phonics",
+      "duration": 20,
+      "instructions": "Practice letter sounds with flashcards"
+    },
+    {
+      "title": "Word Building",
+      "type": "hands-on",
+      "duration": 20,
+      "instructions": "Build CVC words with letter tiles"
+    },
+    {
+      "title": "Story Time",
+      "type": "reading",
+      "duration": 5,
+      "instructions": "Read simple story focusing on target sounds"
+    }
+  ]
+}

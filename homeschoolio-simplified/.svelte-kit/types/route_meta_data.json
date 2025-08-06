@@ -1,0 +1,321 @@
+{
+	"/": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/404": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/api/analytics/dash": [
+		"src/routes/api/analytics/dash/+server.ts"
+	],
+	"/api/analytics/user": [
+		"src/routes/api/analytics/user/+server.ts"
+	],
+	"/api/completion": [
+		"src/routes/api/completion/+server.ts"
+	],
+	"/api/completion/customprompt": [
+		"src/routes/api/completion/customprompt/+server.ts"
+	],
+	"/api/completion/exerciseprompt": [
+		"src/routes/api/completion/exerciseprompt/+server.ts"
+	],
+	"/api/completion/gradingprompt": [
+		"src/routes/api/completion/gradingprompt/+server.ts"
+	],
+	"/api/domain": [
+		"src/routes/api/domain/+server.ts"
+	],
+	"/api/email/course/exercise_submission_update": [
+		"src/routes/api/email/course/exercise_submission_update/+server.ts"
+	],
+	"/api/email/course/newsfeed": [
+		"src/routes/api/email/course/newsfeed/+server.ts"
+	],
+	"/api/email/course/student_prove_payment": [
+		"src/routes/api/email/course/student_prove_payment/+server.ts"
+	],
+	"/api/email/course/student_welcome": [
+		"src/routes/api/email/course/student_welcome/+server.ts"
+	],
+	"/api/email/course/submission_update": [
+		"src/routes/api/email/course/submission_update/+server.ts"
+	],
+	"/api/email/course/teacher_student_buycourse": [
+		"src/routes/api/email/course/teacher_student_buycourse/+server.ts"
+	],
+	"/api/email/course/teacher_student_joined": [
+		"src/routes/api/email/course/teacher_student_joined/+server.ts"
+	],
+	"/api/email/course/teacher_welcome": [
+		"src/routes/api/email/course/teacher_welcome/+server.ts"
+	],
+	"/api/email/invite": [
+		"src/routes/api/email/invite/+server.ts"
+	],
+	"/api/email/verify_email": [
+		"src/routes/api/email/verify_email/+server.ts"
+	],
+	"/api/email/welcome": [
+		"src/routes/api/email/welcome/+server.ts"
+	],
+	"/api/health": [
+		"src/routes/api/health/+server.js"
+	],
+	"/api/lmz/subscription": [
+		"src/routes/api/lmz/subscription/+server.ts"
+	],
+	"/api/polar/portal": [
+		"src/routes/api/polar/portal/+server.ts"
+	],
+	"/api/polar/subscribe": [
+		"src/routes/api/polar/subscribe/+server.ts"
+	],
+	"/api/polar/webhook": [
+		"src/routes/api/polar/webhook/+server.ts"
+	],
+	"/api/unsplash": [
+		"src/routes/api/unsplash/+server.ts"
+	],
+	"/api/verify": [
+		"src/routes/api/verify/+server.js"
+	],
+	"/courses/[id]": [
+		"src/routes/courses/[id]/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/attendance": [
+		"src/routes/courses/[id]/attendance/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/certificates": [
+		"src/routes/courses/[id]/certificates/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/landingpage": [
+		"src/routes/courses/[id]/landingpage/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/lessons": [
+		"src/routes/courses/[id]/lessons/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/lessons/[...lessonParams]": [
+		"src/routes/courses/[id]/lessons/[...lessonParams]/+page.server.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/marks": [
+		"src/routes/courses/[id]/marks/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/people": [
+		"src/routes/courses/[id]/people/+page.js",
+		"src/routes/courses/[id]/people/+layout.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/courses/[id]/people/+layout.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/people/[personId]": [
+		"src/routes/courses/[id]/people/[personId]/+page.ts",
+		"src/routes/courses/[id]/people/+layout.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/settings": [
+		"src/routes/courses/[id]/settings/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/courses/[id]/submissions": [
+		"src/routes/courses/[id]/submissions/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/course/[slug]": [
+		"src/routes/course/[slug]/+page.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/forgot": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/home": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/invite/s/[hash]": [
+		"src/routes/invite/s/[hash]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/invite/s/[hash]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/invite/t/[hash]": [
+		"src/routes/invite/t/[hash]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/invite/t/[hash]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/lms": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/lms/community": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/lms/community/ask": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/lms/community/[slug]": [
+		"src/routes/lms/community/[slug]/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/lms/exercises": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/lms/explore": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/lms/mylearning": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/lms/settings": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/login": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/logout": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/onboarding": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]": [
+		"src/routes/org/[slug]/+page.js",
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/audience": [
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/audience/[...params]": [
+		"src/routes/org/[slug]/audience/[...params]/+page.ts",
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/community": [
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/community/ask": [
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/community/[slug]": [
+		"src/routes/org/[slug]/community/[slug]/+page.js",
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/courses": [
+		"src/routes/org/[slug]/courses/+page.js",
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/quiz": [
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/quiz/[slug]": [
+		"src/routes/org/[slug]/quiz/[slug]/+page.js",
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/settings": [
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/settings/customize-lms": [
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/settings/domains": [
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/settings/teams": [
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/org/[slug]/setup": [
+		"src/routes/org/[slug]/setup/+page.ts",
+		"src/routes/org/[slug]/+layout.server.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/profile/[id]": [
+		"src/routes/profile/[id]/+page.js",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/reset": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/signup": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/upgrade": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.server.ts"
+	]
+}

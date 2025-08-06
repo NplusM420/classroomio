@@ -1,0 +1,40 @@
+{
+  "id": "k-math-counting-10",
+  "title": "Counting to 10",
+  "description": "Learn to count from 1 to 10 with fun activities",
+  "gradeLevel": "kindergarten",
+  "subject": "math",
+  "ageRange": [5, 6],
+  "difficultyLevel": 1,
+  "estimatedDuration": 30,
+  "learningObjectives": [
+    "Count objects from 1 to 10",
+    "Recognize numbers 1-10",
+    "Understand one-to-one correspondence"
+  ],
+  "materialsNeeded": [
+    "Counting bears or blocks",
+    "Number cards",
+    "Worksheets"
+  ],
+  "activities": [
+    {
+      "title": "Count the Bears",
+      "type": "hands-on",
+      "duration": 10,
+      "instructions": "Use counting bears to practice counting from 1 to 10"
+    },
+    {
+      "title": "Number Recognition Game",
+      "type": "interactive",
+      "duration": 15,
+      "instructions": "Match number cards with correct quantity of objects"
+    },
+    {
+      "title": "Counting Song",
+      "type": "music",
+      "duration": 5,
+      "instructions": "Sing counting song while showing fingers"
+    }
+  ]
+}
